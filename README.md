@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, 
 
-<!--
-**snyra/snyra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am Business Analyst with experience in operations, ERP systems, process analysis, and customer support.
 
-Here are some ideas to get you started:
+Currently transitioning into Data Analytics and Automation, developing skills in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- SQL
+- Python
+- REST APIs
+- Data Analytics
+- Process Improvement
+
+## Areas of Interest
+- Business Analysis
+- Operations & Process Improvement
+- ERP Systems
+- Data Analytics
+- Automation
+
+## Tools & Technologies
+- SQL
+- Python
+- Power BI
+- Excel
+- REST APIs
+- PostgreSQL
+
+## Currently Learning
+- Advanced SQL
+- Power BI
+- Process Automation
+- Data Visualization
